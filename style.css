@@ -1,0 +1,31 @@
+.content {
+    border-color: aliceblue;
+    border-radius: 12px;
+    background-color:honeydew;
+    width: auto;
+    text-align: center;
+    padding: 10px;
+    padding-left: 8px;
+}
+
+body {
+    background-color: rgb(116, 182, 182);
+    display: grid;
+    place-items: center; /* Shorthand for align-items + justify-items */
+    height: 100vh;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+ul {
+    list-style-type: none;
+}
+
+li {
+    margin: 0 2em 2em 0;
+}
+
+button {
+    font-size: 24px;
+    border-color: green;
+    border-radius: 8px;
+}
